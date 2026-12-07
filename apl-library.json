@@ -1,0 +1,20 @@
+{
+  "name": "apiverve_useragentparser",
+  "package": "apiverve-useragentparser",
+  "version": "1.0.0",
+  "title": "مكتبة apiverve_useragentparser — مكتبة apiverve_useragentparser للغة APL للغة APL",
+  "description": "مكتبة apiverve_useragentparser للغة APL. كلمات عربية للغة APL تلف حزمة apiverve_useragentparser.",
+  "entry": "apiverve_useragentparser_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "apiverve-useragentparser"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "apiverve_useragentparser"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-apiverve_useragentparser"
+}
